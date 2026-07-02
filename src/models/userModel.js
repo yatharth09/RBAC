@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 const userSchema = new mongoose.Schema({
-    userSchema:{
+    username:{
         type: String,
         required: true,
         unique: true
